@@ -1,0 +1,35 @@
+
+
+
+<style>
+
+/* ================= CHAMBERS ================= */
+
+
+</style>
+
+
+<script>
+
+document.querySelectorAll('.chamber-btn').forEach(function(button) {
+
+    button.addEventListener('click', function(e) {
+
+        e.preventDefault();
+
+        const appointment =
+            document.querySelector('#appointment');
+
+        if (appointment) {
+
+            appointment.scrollIntoView({
+                behavior: 'smooth'
+            });
+
+        }
+
+    });
+
+});
+
+</script>
